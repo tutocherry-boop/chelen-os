@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17140d"><title>Chelen OS — Spatial Desktop</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="desktop-shell" id="desktopShell">
+    <header class="topbar">
+      <button class="brand" id="brandButton" title="Open launcher"><span class="brand-mark">C</span><span>CHELEN OS</span></button>
+      <div class="top-context"><span class="live-dot"></span><span id="activeLabel">DESKTOP ENVIRONMENT</span></div>
+      <div class="top-right"><span class="status-pill" id="processCount">0 PROCESSES</span><button class="top-icon" id="taskButton" title="Task manager">▤</button><button class="top-icon" id="settingsButton" title="Settings">◈</button><span class="clock" id="clock"></span></div>
+    </header>
+    <main class="desktop-area" id="desktopArea">
+      <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="grid-glow"></div>
+      <section class="welcome-copy"><div class="eyebrow">CHELEN OS / PERSONAL COMPUTING SPACE</div><h1>Make room<br>for <em>everything.</em></h1><p>A spatial workspace for sound, cinema and creation.</p><div class="welcome-actions"><button class="launch-primary" id="openLauncher">OPEN APP LIBRARY <span>↗</span></button><span class="shortcut-hint">ALT + K</span></div></section>
+      <div class="desktop-tiles" aria-label="Desktop shortcuts">
+        <button class="desktop-tile" data-open="music"><span class="tile-icon music-icon">♫</span><b>Jisoo Music App</b><small>JISOO OS 2.0</small></button>
+        <button class="desktop-tile" data-open="movie"><span class="tile-icon movie-icon">▻</span><b>Movie Theater</b><small>Local & web video</small></button>
+        <button class="desktop-tile" data-open="tasks"><span class="tile-icon task-icon">▤</span><b>Task Control</b><small>Processes & windows</small></button>
+      </div>
+      <div class="window-layer" id="windowLayer"></div>
+      <aside class="launcher" id="launcher" aria-hidden="true">
+        <div class="launcher-head"><div><div class="eyebrow">CHELEN OS APPLICATION SPACE</div><h2>App library</h2></div><button class="close-round" id="closeLauncher">×</button></div>
+        <div class="launcher-search"><span>⌕</span><input id="appSearch" placeholder="Search applications…" autocomplete="off"></div>
+        <div class="app-grid" id="appGrid">
+          <button class="app-card" data-open="music"><span class="app-icon music-icon">♫</span><b>Jisoo Music App</b><small>JISOO OS 2.0</small></button>
+          <button class="app-card" data-open="movie"><span class="app-icon movie-icon">▻</span><b>Movie Theater</b><small>Video player</small></button>
+          <button class="app-card" data-open="tasks"><span class="app-icon task-icon">▤</span><b>Task Control</b><small>Manage processes</small></button>
+          <button class="app-card" data-open="monitor"><span class="app-icon monitor-icon">⌁</span><b>System Monitor</b><small>Runtime information</small></button>
+          <button class="app-card" data-open="settings"><span class="app-icon settings-icon">◈</span><b>Preferences</b><small>Desktop settings</small></button>
+          <button class="app-card" data-open="about"><span class="app-icon about-icon">✳</span><b>About Chelen OS</b><small>System information</small></button>
+        </div>
+        <div class="launcher-foot"><span>LOCAL-FIRST DESKTOP</span><span>BUILD 1.0.0</span></div>
+      </aside>
+      <div class="toast" id="toast" role="status"></div>
+    </main>
+    <footer class="dock-wrap"><nav class="dock" id="dock" aria-label="Application dock">
+      <button class="dock-app home-dock" id="dockHome" title="App library"><span>✳</span></button><i class="dock-divider"></i>
+      <button class="dock-app" data-open="music" title="Jisoo Music App"><span class="music-icon">♫</span><i></i></button>
+      <button class="dock-app" data-open="movie" title="Movie Theater"><span class="movie-icon">▻</span><i></i></button>
+      <button class="dock-app" data-open="tasks" title="Task Control"><span class="task-icon">▤</span><i></i></button>
+      <button class="dock-app" data-open="monitor" title="System Monitor"><span class="monitor-icon">⌁</span><i></i></button>
+      <i class="dock-divider"></i><button class="dock-app" data-open="settings" title="Preferences"><span class="settings-icon">◈</span><i></i></button>
+    </nav></footer>
+  </div>
+  <script src="/app.js"></script>
+</body></html>
