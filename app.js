@@ -20,7 +20,7 @@
   }
   function appBody(id) {
     if(id==='music') {
-      const frame=document.createElement('iframe'); frame.className='music-frame'; frame.title='Jisoo Music App'; frame.src='/music/'; frame.allow='autoplay; fullscreen; picture-in-picture'; frame.referrerPolicy='strict-origin-when-cross-origin';
+      const frame=document.createElement('iframe'); frame.className='music-frame'; frame.title='Jisoo Music App'; frame.src='./chelen-os-public/music/'; frame.allow='autoplay; fullscreen; picture-in-picture'; frame.referrerPolicy='strict-origin-when-cross-origin';
       frame.addEventListener('load',()=>{ const w=windows.get('music'); if(w) w.status.textContent='RUNNING'; });
       return frame;
     }
